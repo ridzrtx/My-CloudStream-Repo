@@ -1,0 +1,8 @@
+{
+  "name": "My CloudStream Repo",
+  "description": "My Personal Extensions",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/ridzrtx/My-CloudStream-Repo/builds/plugins.json"
+  ]
+}
